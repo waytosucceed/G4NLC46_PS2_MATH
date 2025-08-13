@@ -1,0 +1,128 @@
+{
+  "heading": "Probability Scale",
+  "topics": [
+    {
+        "heading": "Probability Scale",
+        "questions": [
+  {
+    "questionNo": 2,
+    "question": "Lina and Sam then started to play a questionnaire.Lina asked Sam “Where do you mark the probability of getting an odd number in a die, in the probability scale”?. What will be Sam’s answer?",
+    "options": [
+      {"text": "0"},
+      {"text": "1"},
+      {"text": "½"},
+      {"text": "None of these"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 3,
+    "question": "Now Sam asked Lina, “Where do you mark the probability of getting a red ball from a basket of all green balls”. What will be Lina’s answer?",
+    "options": [
+      {"text": "At 0"},
+      {"text": "At 1"},
+      {"text": "At ½"},
+      {"text": "None of these"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 4,
+    "question": "Now it's Lina’s turn. She asked Sam “What is the probability of picking a guava from a watermelon plant”?",
+    "options": [
+      {"text": "1"},
+      {"text": "0"},
+      {"text": "½"},
+      {"text": "Between 0 and ½"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": "Now Sam asked Lina, “What is the probability of getting a tail if you toss a coin”?Help her find the answer.",
+    "options": [
+      {"text": "0"},
+      {"text": "1"},
+      {"text": "½"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 6,
+    "question": "Lina then asked Sam, “What is the probability of getting 2 heads at the same time when flipping a coin”?",
+    "options": [
+      {"text": "1"},
+      {"text": "½"},
+      {"text": "0"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Again Questionnaire continued and now it's Sam’s turn. He asked Lina “How much is the chance of getting a red card from 2 black and 2 red cards.”?<br><img width='35%' src='./assests/images/question/1.png'>",
+    "options": [
+      {"text": "0"},
+      {"text": "½"},
+      {"text": "Between 0 and ½"},
+      {"text": "Between ½ and 1"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "Lina asked Sam “What is the probability that your friend's birthday is on February 30”?",
+    "options": [
+      {"text": "1"},
+      {"text": "Between ½ and 1"},
+      {"text": "0"},
+      {"text": "Between 0 and ½"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": "Sam thought of some hard questions and asked Lina “Is the probability of wearing 8 shirts at the same time 0 or 1?”.",
+    "options": [
+      {"text": "0"},
+      {"text": "1"},
+      {"text": "Neither"},
+      {"text": "Can be 0 or 1"}
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": "Lina then asked a hard question to Sam, “Why is the probability of getting a tail on tossing a coin is ½?”. Help Sam to tell the answer",
+    "options": [
+      {"text": "Because it has 2 heads"},
+      {"text": "Because it has 2 sides with tails"},
+      {"text": "Because it has 1 head and 1 tail on both sides."},
+      {"text": "Cannot explain"}
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 12,
+    "question": "Sam says that ‘the chance of my age being lesser than my younger brother is 1’. Do you agree?",
+    "options": [
+      {"text": "Agree"},
+      {"text": "Disagree"}
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 13,
+    "question": " Now Lina’s mom came there and asked them “What is the probability of you both to travel a jungle 1000 km away from your houses by foot?”. Whoever tells the correct answer wins this game.",
+    "options": [
+      {"text": "1"},
+      {"text": "0"},
+      {"text": "½"},
+      {"text": "All"}
+    ],
+    "answer": 1
+  }
+]
+
+      }
+  ]
+}
